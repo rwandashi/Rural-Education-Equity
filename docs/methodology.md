@@ -124,4 +124,4 @@ Run notebooks in this order:
 
 ## Citation
 
-Rwandashi, E. (2026). Georgia Rural Education Equity Dashboard. GitHub. https://github.com/rwandashi/rural-edu-equity
+Rwandashi, E. (2026). Georgia Rural Education Equity Dashboard. GitHub. https://rwandashi.github.io/Rural-Education-Equity/
