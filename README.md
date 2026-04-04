@@ -2,7 +2,7 @@
 
 An interactive, public-facing dashboard that visualizes educational inequality across Georgia's 180 public school districts using a composite equity index built from four federal datasets.
 
-**[View the Live Dashboard](https://rwandashi.github.io/rural-edu-equity/)**
+**[View the Live Dashboard](https://rwandashi.github.io/Rural-Education-Equity/)**
 
 ## The Problem
 
